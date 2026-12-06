@@ -1,0 +1,94 @@
+[
+  {
+    "feedId": "e134d3f34de57ed1",
+    "source": "instahyre.com",
+    "sourceId": "520152",
+    "title": "Python Engineer",
+    "company": "MindInventory",
+    "city": "Ahmedabad",
+    "locations": [
+      "Ahmedabad"
+    ],
+    "remote": false,
+    "internship": false,
+    "experienceMin": null,
+    "experienceMax": null,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryPeriod": null,
+    "salaryText": null,
+    "skills": [
+      "Backend",
+      "Django",
+      "FastAPI",
+      "Python"
+    ],
+    "category": null,
+    "postedAt": null,
+    "url": "https://www.instahyre.com/job-520152-python-engineer-at-mindinventory-ahmedabad/",
+    "isNew": null,
+    "firstSeenAt": null,
+    "scrapedAt": "2026-12-06T02:43:08Z"
+  },
+  {
+    "feedId": "e122cbb4c2f7d455",
+    "source": "apna.co",
+    "sourceId": "692562120",
+    "title": "Full-stack Developer",
+    "company": "Add Phone Book",
+    "city": "Hyderabad",
+    "locations": [
+      "Hyderabad"
+    ],
+    "remote": true,
+    "internship": false,
+    "experienceMin": 2,
+    "experienceMax": null,
+    "salaryMin": 15000,
+    "salaryMax": 25000,
+    "salaryCurrency": "INR",
+    "salaryPeriod": "month",
+    "salaryText": null,
+    "skills": null,
+    "category": null,
+    "postedAt": null,
+    "url": "https://apna.co/job/hyderabad-region/full-stack-developer-692562120",
+    "isNew": null,
+    "firstSeenAt": null,
+    "scrapedAt": "2026-12-06T02:43:08Z"
+  },
+  {
+    "feedId": "b3929413a1a9ce88",
+    "source": "hirist.tech",
+    "sourceId": "1687934",
+    "title": "Python Engineer",
+    "company": "Natwest Digital Services India Pvt Ltd",
+    "city": "Bangalore",
+    "locations": [
+      "Bangalore"
+    ],
+    "remote": false,
+    "internship": null,
+    "experienceMin": 8,
+    "experienceMax": 13,
+    "salaryMin": null,
+    "salaryMax": null,
+    "salaryCurrency": null,
+    "salaryPeriod": null,
+    "salaryText": null,
+    "skills": [
+      "Data Engineering",
+      "Python",
+      "PySpark",
+      "React.js",
+      "PostgreSQL"
+    ],
+    "category": "Backend Development",
+    "postedAt": "2026-12-05T04:12:34Z",
+    "url": "https://www.hirist.tech/j/natwest-python-engineer-data-application-solutions-1687934",
+    "isNew": null,
+    "firstSeenAt": null,
+    "scrapedAt": "2026-12-06T02:43:17Z"
+  }
+]
